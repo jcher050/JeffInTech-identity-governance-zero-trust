@@ -1,6 +1,4 @@
-﻿return
-# EXPLANATION: I copy one command at a time. This stops the whole file from running.
-
+﻿
 
 
 hostname
@@ -671,21 +669,6 @@ Get-EventLog -LogName Security -ComputerName CLIENT10 -Newest 10 | Format-List |
 Get-WinEvent -LogName Security -MaxEvents 10 |
     Select-Object TimeCreated,Id,ProviderName,Message
 # EXPLANATION: Shows the last 10 Security events with the date, event ID, source and message.
-
-
-
-$num1 = 1
-# EXPLANATION: Assigns the value 1 to the variable $num1.
-
-
-
-$num2 = 2
-# EXPLANATION: Assigns the value 2 to the variable $num2.
-
-
-
-$num1 + $num2
-# EXPLANATION: Adds the two variables and returns 3.
 
 
 
